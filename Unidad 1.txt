@@ -1,0 +1,20 @@
+Unidad 1:
+
+Sistema Binario: El sistema Binario es un método numérico que solo consiste en 2 números 1 y 0. Porque es fundamental conocer este lenguaje? por que comprendemos internamente el funcionamiento del software de una computadora., ya que esto explica que imágenes, texto, sonido y video se puede resumir en lenguaje binario, esta base significa únicamente 2 cosas (Encendido / apagado), (Alto / Bajo), (Caliente / Frio) etc... es por eso que para la programación debemos ser muy específicos ya que los traductores humanos solo pueden decidir entre bueno = Corre el código / Malo = falla el código.
+
+
+Editores de text o traductores
+
+Ya que el trabajar directamente con el código binario seria muy extenso ya que para representar una letra se utilizan varios números, por ejemplo (para la palabra Hola, su escritura binaria seria (01101000 01101111 01101100 01100001)) el hacer esto manualmente seria desastroso para los programadores ya que por ser muy extenso y sin ayuda, podemos cometer varios errores logrando una fatalidad en nuestros programas, por lo tanto solemos utilizar editores de text o traductores, "lenguajes de programación" o plataformas para asistirnos con esta tarea, los editores de texto son lo mas parecido a una comunicación natural con la computadora.
+
+Entre otros tenemos: Vim (Vi IMproved), Visual studio code, JRE, eclipse etc.
+
+
+Logica de programación:
+
+nos brinda las herramientas necesarias para ayudarnos a reconocer entre dos o más enunciados que es verdadero y que es falso, dicho de otra forma: es la habilidad de estructurar ideas en una secuencia coherente y sin espacios en blanco para resolver problemas, ayudándonos a traducirlo a instrucciones para que una computadora pueda ejecutar el programa correcto.
+
+
+Lenguajes de Programación 
+
+Como hemos explicado antes, un programa es una serie de instrucciones que le damos a un computador a manera que resuelva un problema, escrito en código binario pero no necesariamente usarlo ya que seria muy tedioso.
