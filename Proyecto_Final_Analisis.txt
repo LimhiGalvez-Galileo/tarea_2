@@ -1,0 +1,59 @@
+Proyecto Final del Curso
+
+CONTEXTO
+La empresa de seguros TK-U, ubicada en la ciudad Jedha, realiza cientos de
+cotizaciones a diario para sus posibles clientes/asegurados. El inconveniente
+que se tiene hasta la fecha es que las cotizaciones se realizan de forma
+manual, lo cual hace que las personas pierdan mucho tiempo y que se
+generen como máximo 50 cotizaciones al día.
+
+Esto está causando un gran atraso para la entrega de las cotizaciones y
+posiblemente están perdiendo una gran cantidad de posibles clientes.
+Dado que usted ya tiene los conocimientos necesarios para poder realizar un
+Cotizador automático para la empresa de seguros TK-U, se requiere que
+usted complete los siguientes requisitos, le proveen un programa base en el
+cual debe de completar los requerimientos.
+
+
+ANALISIS:
+
+El cliente tiene un serio problema de automatización, ya que regularmente los procesos y procedimientos ya están estipulados y estructurados,  según las instrucciones dadas habrían cambios en la cotización dependiendo de que si el usuario es casado, edades del asegurado y/o del conyugue y de cuantos hijos tienen.
+
+
+ALGORITMO
+
+• Preguntar el nombre del asegurado
+• Preguntar la edad del asegurado
+	• Si la edad del asegurado es menor a 18 años entonces no se puede asegurar
+	• Si la edad es mayor a 18 años entonces se puede continuar
+• preguntar si el asegurado es casado
+	• Si es casado preguntar por los datos del conyugue
+	• Si no es casado entonces seguir con la siguiente pregunta
+• Preguntar si el asegurado tiene hijos
+	• Si tiene hijos preguntar cuantos hijos tiene
+	• Si no tiene hijos proseguir con el programa
+
+***** pasando a la toma de decisiones****
+
+• Si el asegurado o el conyugue están entre el rango de 18 a 24 años 
+	• Si, hacer un recargo sobre el precio base del 10%
+
+• Si el asegurado o el conyugue están entre el rango 25 a 49 años 
+	• Si, hacer un recargo sobre el precio base del 20%
+
+• Si el asegurado o el conyugue tienen 50 años o mas
+	• Si, hacer un recargo del 30%
+
+• Si el asegurado tiene hijos
+	• Se hace un recargo del 20% sobre el precio base por hijo
+
+***** Desplegar informacion *******
+• desplegar el nombre del asegurado
+• desplegar el precio base del seguro mas los recargos
+• desplegar el total o el precio final.
+
+ 
+
+
+
+

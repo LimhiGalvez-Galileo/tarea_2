@@ -1,0 +1,31 @@
+ALGORITMO
+
+• Preguntar el nombre del asegurado
+• Preguntar la edad del asegurado
+	• Si la edad del asegurado es menor a 18 años entonces no se puede asegurar
+	• Si la edad es mayor a 18 años entonces se puede continuar
+• preguntar si el asegurado es casado
+	• Si es casado preguntar por los datos del conyugue
+	• Si no es casado entonces seguir con la siguiente pregunta
+• Preguntar si el asegurado tiene hijos
+	• Si tiene hijos preguntar cuantos hijos tiene
+	• Si no tiene hijos proseguir con el programa
+
+***** pasando a la toma de decisiones****
+
+• Si el asegurado o el conyugue están entre el rango de 18 a 24 años 
+	• Si, hacer un recargo sobre el precio base del 10%
+
+• Si el asegurado o el conyugue están entre el rango 25 a 49 años 
+	• Si, hacer un recargo sobre el precio base del 20%
+
+• Si el asegurado o el conyugue tienen 50 años o mas
+	• Si, hacer un recargo del 30%
+
+• Si el asegurado tiene hijos
+	• Se hace un recargo del 20% sobre el precio base por hijo
+
+***** Desplegar informacion *******
+• desplegar el nombre del asegurado
+• desplegar el precio base del seguro mas los recargos
+• desplegar el total o el precio final.
