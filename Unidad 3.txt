@@ -1,0 +1,21 @@
+Unidad 3
+
+Controlador de Versiones:
+
+Un controlador de versiones es una herramienta que sirve para guardar, organizar y rastrear los cambios que se hacen en archivos a lo largo del tiempo, sobre todo en proyectos de software. comúnmente se usa la herramienta GitHub, sin embargo no es el unico que existe, entre otros podremos mencionar Subversion o SVN, mercurial, monotone, bitkeeper, perforce etc.
+
+para esta unidad utilizamos varias herramientas aparte de la pagina github.com como por ejemplo el git bash, que es una comando CMD pero realizado en Linux para subir y actualizar archivos a la pagina por linea de comandos, sin embargo se puede subir archivos de manera mas simple y rápida por modo grafico (drag en drop) por medio del Git desktop o por medio del GUI de GitHub, sin embargo para este ejercicio usaremos las lineas de comando
+
+en este ejercicio usamos comandos tales como
+
+Git add .: Que permite añadir los archivos a al branch deseado (folder dentro de GitHub)
+Git Init.: Que permite inicializar la carga de archivos en la carpeta local deseada
+Git Commit -m "".: Nos permite añadir comentarios extra o títulos de los cambios realizados y guardar los cambios en los archivos
+Git Push -u Origin main: enviar los cambios a GitHub.com
+Git remote: permite gestionar los repositorios remotos
+Git Clone: Clona o copia un repositorio
+Git status: permite ver un estado del proyecto
+Git checkout -- nombre del archivo: nos permite deshacer los cambios.
+
+****************************************
+Conclusiones, para poder hacer estos ejercicios me fue un poco difícil puesto que las instrucciones dadas para ello fueron un poco limitadas y no hay un material escrito para saber las instrucciones a poder utilizar en Git Bash, además tuve que valerme de la ayuda de un compañero por error en la configuración de Git bash. sin embargo gracias a la ayuda de el compañero, además gracias al uso de otros tutoriales pude acostumbrarme al uso de los comandos para usar en el Git bash.
